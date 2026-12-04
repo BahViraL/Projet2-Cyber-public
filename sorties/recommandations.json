@@ -1,0 +1,134 @@
+[
+  {
+    "host": "gacrux.i-0920036c8ca91e501",
+    "categorie": "Renforcement des configurations",
+    "action": "Restreindre l'accès au service SSH (port 22) depuis Internet en configurant les règles de sécurité AWS et les listes de contrôle d'accès (ACL).",
+    "priorite": 1
+  },
+  {
+    "host": "mars.i-08e52f8b5a034012d",
+    "categorie": "Renforcement des configurations",
+    "action": "Restreindre l'accès au service SSH (port 22) depuis Internet en configurant les règles de sécurité AWS et les listes de contrôle d'accès (ACL).",
+    "priorite": 1
+  },
+  {
+    "host": "BSTOLL-L",
+    "categorie": "Renforcement des configurations",
+    "action": "Activer le contrôle de compte d'utilisateur (UAC / EnableLUA=1) sur le poste de travail Windows.",
+    "priorite": 1
+  },
+  {
+    "host": "MKRAEUS-L",
+    "categorie": "Renforcement des configurations",
+    "action": "Activer le contrôle de compte d'utilisateur (UAC / EnableLUA=1) sur le poste de travail Windows.",
+    "priorite": 1
+  },
+  {
+    "host": "ghoppy@froth.ly",
+    "categorie": "Activation du MFA",
+    "action": "Activer l'authentification multifacteur (MFA) pour le compte cloud et ses accès aux applications Office 365.",
+    "priorite": 1
+  },
+  {
+    "host": "jacobsmythe@frothly.onmicrosoft.com",
+    "categorie": "Activation du MFA",
+    "action": "Activer l'authentification multifacteur (MFA) pour le compte cloud et son accès à Office 365 Exchange Online.",
+    "priorite": 1
+  },
+  {
+    "host": "klagerfield@froth.ly",
+    "categorie": "Activation du MFA",
+    "action": "Activer l'authentification multifacteur (MFA) pour le compte cloud et ses accès aux applications Office 365.",
+    "priorite": 1
+  },
+  {
+    "host": "hoth",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité pour traiter les vulnérabilités critiques listées dans la KEV CISA, notamment CVE-2024-38475, CVE-2021-40438 et CVE-2019-0211 sur Apache, ainsi que les failles sur Tomcat et Bash.",
+    "priorite": 1
+  },
+  {
+    "host": "gacrux.i-06fea586f3d3c8ce8",
+    "categorie": "Application de correctifs",
+    "action": "Mettre à jour le noyau Linux et les composants système pour corriger les CVE KEV identifiées (ex: CVE-2021-22555, CVE-2023-0266, CVE-2018-14634, CVE-2021-40438).",
+    "priorite": 1
+  },
+  {
+    "host": "172.16.2.234",
+    "categorie": "Segmentation réseau",
+    "action": "Isoler le serveur de base de données (port MySQL 3306 exposé) derrière une segmentation réseau stricte limitant l'accès aux seuls serveurs applicatifs autorisés.",
+    "priorite": 1
+  },
+  {
+    "host": "172.16.3.197",
+    "categorie": "Segmentation réseau",
+    "action": "Isoler le serveur de base de données (port MySQL 3306 exposé) derrière une segmentation réseau stricte limitant l'accès aux seuls serveurs applicatifs autorisés.",
+    "priorite": 1
+  },
+  {
+    "host": "gacrux.i-06fea586f3d3c8ce8",
+    "categorie": "Mise à jour de version",
+    "action": "Mettre à jour PHP 5.3.29 et httpd 2.2.34 qui sont des versions obsolètes et non maintenues vers des versions supportées.",
+    "priorite": 2
+  },
+  {
+    "host": "gacrux.i-0920036c8ca91e501",
+    "categorie": "Mise à jour de version",
+    "action": "Mettre à jour PHP 5.3.29 et httpd 2.2.34 qui sont des versions obsolètes et non maintenues vers des versions supportées.",
+    "priorite": 2
+  },
+  {
+    "host": "gacrux.i-09cbc261e84259b54",
+    "categorie": "Mise à jour de version",
+    "action": "Mettre à jour PHP 5.3.29 et httpd 2.2.34 qui sont des versions obsolètes et non maintenues vers des versions supportées.",
+    "priorite": 2
+  },
+  {
+    "host": "gacrux.i-0cc93bade2b3cba63",
+    "categorie": "Mise à jour de version",
+    "action": "Mettre à jour PHP 5.3.29 et httpd 2.2.34 qui sont des versions obsolètes et non maintenues vers des versions supportées.",
+    "priorite": 2
+  },
+  {
+    "host": "ip-172-16-0-109.ec2.internal",
+    "categorie": "Mise à jour de version",
+    "action": "Mettre à jour Apache 2.2.34 vers une version récente et maintenue pour corriger la CVE-2021-40438.",
+    "priorite": 2
+  },
+  {
+    "host": "ABUNGST-L",
+    "categorie": "Application de correctifs",
+    "action": "Mettre à jour Google Chrome et les composants Windows pour traiter les CVE listées dans la KEV CISA (ex: CVE-2020-1147).",
+    "priorite": 2
+  },
+  {
+    "host": "BGIST-L",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité du système d'exploitation Windows pour corriger la CVE-2020-1147.",
+    "priorite": 2
+  },
+  {
+    "host": "BTUN-L",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité sur les logiciels tiers (7-Zip, Notepad++) et le système d'exploitation Windows.",
+    "priorite": 2
+  },
+  {
+    "host": "FYODOR-L",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité du système d'exploitation Windows pour corriger la CVE-2020-1147.",
+    "priorite": 2
+  },
+  {
+    "host": "JWORTOS-L",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité sur les postes de travail Windows pour traiter les vulnérabilités KEV.",
+    "priorite": 2
+  },
+  {
+    "host": "PCERF-L",
+    "categorie": "Application de correctifs",
+    "action": "Appliquer les correctifs de sécurité sur les postes de travail Windows pour traiter les vulnérabilités KEV.",
+    "priorite": 2
+  }
+]
