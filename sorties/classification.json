@@ -1,0 +1,350 @@
+[
+  {
+    "host": "172.16.2.234",
+    "type": "Serveur base de données",
+    "criteres": {
+      "frequence": 2,
+      "exposition": 2,
+      "role": 3,
+      "donnees": 4
+    },
+    "criticite": 3,
+    "justification_ia": "Cet actif écoute sur le port MySQL (3306), ce qui indique un rôle de base de données interne."
+  },
+  {
+    "host": "172.16.3.197",
+    "type": "Serveur base de données",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 2,
+      "role": 3,
+      "donnees": 4
+    },
+    "criticite": 3,
+    "justification_ia": "La présence du port d'écoute 3306 caractérise un serveur de base de données MySQL."
+  },
+  {
+    "host": "192.168.9.20",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 1,
+      "exposition": 2,
+      "role": 3,
+      "donnees": 3
+    },
+    "criticite": 2,
+    "justification_ia": "Cet actif écoute sur le port HTTPS (443), indiquant un service web sécurisé."
+  },
+  {
+    "host": "192.168.9.31",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 3,
+      "exposition": 2,
+      "role": 3,
+      "donnees": 3
+    },
+    "criticite": 3,
+    "justification_ia": "L'écoute exclusive sur le port HTTPS (443) suggère la présence d'un serveur web sécurisé."
+  },
+  {
+    "host": "ABUNGST-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Il s'agit d'un poste utilisateur Windows 10 équipé d'outils de bureautique et de sécurité."
+  },
+  {
+    "host": "BGIST-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Nom et configuration caractéristiques d'un poste de travail Windows professionnel."
+  },
+  {
+    "host": "BSTOLL-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste client Windows 10 Enterprise utilisé par un collaborateur avec des outils de développement."
+  },
+  {
+    "host": "BTUN-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste de travail Windows 10 doté d'une protection endpoint et d'une connectivité VPN."
+  },
+  {
+    "host": "FROTHLY-FW1",
+    "type": "Équipement réseau (pare-feu)",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 4,
+      "role": 5,
+      "donnees": 1
+    },
+    "criticite": 4,
+    "justification_ia": "L'utilisation de sourcetypes Cisco ASA identifie clairement le pare-feu périmétrique de l'entreprise."
+  },
+  {
+    "host": "FYODOR-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste client Windows 10 Pro standardisé au sein du parc informatique de l'entreprise."
+  },
+  {
+    "host": "JWORTOS-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste de travail Windows 10 standard avec suite bureautique et agent EDR."
+  },
+  {
+    "host": "MKRAEUS-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 5,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste utilisateur Windows 10 disposant en outre de services de prise de main à distance (VNC)."
+  },
+  {
+    "host": "OD-FM-NA-i-0ad2d665d4bdace22.amazonaws.com",
+    "type": "Service cloud AWS",
+    "criteres": {
+      "frequence": 1,
+      "exposition": 1,
+      "role": 3,
+      "donnees": 3
+    },
+    "criticite": 2,
+    "justification_ia": "Le nom de domaine indique une instance hébergée dans l'infrastructure cloud AWS."
+  },
+  {
+    "host": "PCERF-L",
+    "type": "Poste de travail Windows",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 3,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 3,
+    "justification_ia": "Poste de travail Windows 10 Pro standard connecté au domaine et surveillé par le SOC."
+  },
+  {
+    "host": "SEPM",
+    "type": "Serveur interne (découvert par le trafic)",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 1,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 3,
+    "justification_ia": "La multitude de logs Symantec Endpoint Protection indique le serveur de gestion de la sécurité."
+  },
+  {
+    "host": "console.us.code42.com:443",
+    "type": "Service SaaS",
+    "criteres": {
+      "frequence": 3,
+      "exposition": 1,
+      "role": 3,
+      "donnees": 4
+    },
+    "criticite": 3,
+    "justification_ia": "Solution SaaS externe de gestion des données et de sauvegarde (Code42)."
+  },
+  {
+    "host": "gacrux.i-06fea586f3d3c8ce8",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Instance Linux Amazon hébergeant un serveur web Apache et PHP."
+  },
+  {
+    "host": "gacrux.i-0920036c8ca91e501",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Serveur Amazon Linux exécutant des services web avec des connexions exposées."
+  },
+  {
+    "host": "gacrux.i-09cbc261e84259b54",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Instance Linux hébergeant des services applicatifs web et PHP."
+  },
+  {
+    "host": "gacrux.i-0cc93bade2b3cba63",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Serveur Linux Amazon participant à l'infrastructure web hébergée dans le cloud."
+  },
+  {
+    "host": "hoth",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 4
+    },
+    "criticite": 4,
+    "justification_ia": "Serveur Ubuntu complet exécutant Apache, Tomcat et MariaDB pour les applications internes."
+  },
+  {
+    "host": "ip-172-16-0-109.ec2.internal",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 4,
+      "role": 3,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Instance interne AWS exposant un service web Apache (port 80)."
+  },
+  {
+    "host": "ip-172-31-36-235",
+    "type": "Service cloud AWS",
+    "criteres": {
+      "frequence": 3,
+      "exposition": 1,
+      "role": 3,
+      "donnees": 3
+    },
+    "criticite": 2,
+    "justification_ia": "Ressource interne AWS générant des journaux de gestion Office 365."
+  },
+  {
+    "host": "mars.i-08e52f8b5a034012d",
+    "type": "Serveur web",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 5,
+      "role": 4,
+      "donnees": 3
+    },
+    "criticite": 4,
+    "justification_ia": "Serveur Linux Amazon exécutant des services cloud avec un accès SSH potentiellement exposé."
+  },
+  {
+    "host": "matar",
+    "type": "Serveur interne (découvert par le trafic)",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 5,
+      "role": 3,
+      "donnees": 2
+    },
+    "criticite": 4,
+    "justification_ia": "Passerelle ou serveur interne observé via les flux réseau traversant l'infrastructure."
+  },
+  {
+    "host": "ntesla",
+    "type": "Serveur interne (découvert par le trafic)",
+    "criteres": {
+      "frequence": 1,
+      "exposition": 1,
+      "role": 2,
+      "donnees": 2
+    },
+    "criticite": 2,
+    "justification_ia": "Actif interne identifié principalement par des requêtes DNS et HTTP."
+  },
+  {
+    "host": "serverless",
+    "type": "Service cloud AWS",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 1,
+      "role": 4,
+      "donnees": 4
+    },
+    "criticite": 4,
+    "justification_ia": "Regroupe les services managés AWS (CloudWatch, RDS, GuardDuty) critiques pour l'infrastructure."
+  },
+  {
+    "host": "splunk.froth.ly",
+    "type": "Serveur SIEM (Splunk)",
+    "criteres": {
+      "frequence": 4,
+      "exposition": 1,
+      "role": 5,
+      "donnees": 5
+    },
+    "criticite": 4,
+    "justification_ia": "Plateforme centrale de collecte et d'analyse des journaux de sécurité (SIEM)."
+  },
+  {
+    "host": "splunkhwf.froth.ly",
+    "type": "Serveur SIEM (Splunk)",
+    "criteres": {
+      "frequence": 5,
+      "exposition": 1,
+      "role": 4,
+      "donnees": 4
+    },
+    "criticite": 4,
+    "justification_ia": "Forwarder ou composant d'infrastructure lié à la centralisation des logs Splunk."
+  }
+]
